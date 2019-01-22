@@ -22,3 +22,9 @@
 > Preencha o campo **Branch name** com **CucumberEx002** e clique em **Finish**
 >
 > Pronto! O Projeto está configurado e você está trabalhando no seu próprio branch.
+
+**Passo 3 - Execução de Testes**
+* Dentro de **src/test/java** procure o package **br.ufsc.cucumber**, clique com o botão direito sobre o arquivo **TestRunner.java** e selecione a opção  **Run As**->**jUnit**
+
+**Passo 4 - Codificação do Glue Code**
+* Quando você executou os steps no Passo 3, o sistema retornou um erro de que estes steps não estavam codificado. Então, copie a saída do console e implemente o glue code e execute os testes novamente. Faça ajustes até que todos os testes sejam executados com sucesso.
