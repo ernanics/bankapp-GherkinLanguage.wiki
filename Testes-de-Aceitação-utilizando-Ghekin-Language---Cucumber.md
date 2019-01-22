@@ -29,4 +29,4 @@
 **Passo 4 - Codificação do Glue Code**
 * Quando você executou os steps no Passo 3, o sistema retornou um erro de que estes steps não estavam codificado. Então, copie a saída do console e implemente o glue code e execute os testes novamente. Faça ajustes até que todos os testes sejam executados com sucesso.
 
-Mais informações em: https://github.com/douglashiura/us-uid/wiki
+Mais informações em: https://docs.cucumber.io/cucumber/
