@@ -21,4 +21,4 @@
 >
 > Preencha o campo **Branch name** com **CucumberEx002** e clique em **Finish**
 >
-> Pronto! O Projeto está configurado e você está trabalhando em uma branch própria.
+> Pronto! O Projeto está configurado e você está trabalhando no seu próprio branch.
